@@ -1,0 +1,51 @@
+1
+00:00:03,200 --> 00:00:06,050
+Runners ramp too fast in February and pick up
+
+2
+00:00:06,050 --> 00:00:09,280
+a niggle, or build too slowly and arrive untrained.
+
+3
+00:00:09,730 --> 00:00:15,680
+Cadence Barograph traces chronic fitness against acute fatigue on a brass recording barograph.
+
+4
+00:00:16,629 --> 00:00:20,235
+When this week spikes above 1.5 times last month,
+
+5
+00:00:20,235 --> 00:00:23,989
+the brass nib crosses into the crimson danger band.
+
+6
+00:00:24,439 --> 00:00:27,604
+Switching to the Coach view shows only shared club
+
+7
+00:00:27,604 --> 00:00:30,959
+zones; private session notes never leave the athlete.
+
+8
+00:00:31,771 --> 00:00:35,168
+For a runner with only fifteen days of history, the
+
+9
+00:00:35,168 --> 00:00:38,831
+barograph holds off on a ratio and shows building base.
+
+10
+00:00:39,634 --> 00:00:44,000
+When a severity two niggle is logged, the Tide table automatically
+
+11
+00:00:44,000 --> 00:00:47,704
+caps allowed daily load at sixty percent for seven days.
+
+12
+00:00:48,516 --> 00:00:51,616
+And with a race date set, the Race card maps the
+
+13
+00:00:51,616 --> 00:00:56,136
+final fourteen-day taper at seventy then fifty percent of peak volume.
